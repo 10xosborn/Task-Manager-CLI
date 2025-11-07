@@ -1,0 +1,6 @@
+#Compiled Files
+*.class
+*.jar
+
+#Output Folder
+out/
